@@ -109,21 +109,3 @@ python python/build_excel_summary.py    # Excel deliverable
 - Blended trend + momentum model projects monthly revenue of **~$159K,
   ~$160K, ~$161K** over the next quarter.
 
-## How to talk about this in an interview
-
-- **SQL**: Explain the acquisition/engagement/retention KPI queries — window-
-  free cohort-offset math using date arithmetic, `GROUP BY` rollups, and why
-  cohort analysis needs a self-referencing "first purchase" CTE.
-- **RFM**: Explain quintile binning (`pd.qcut`), why recency is inverted
-  (lower days = better = higher score), and how the 3 scores combine into
-  actionable segments a marketing team can target differently.
-- **Cohort Analysis**: Explain the pivot from long format (cohort_month,
-  month_offset, retention_pct) to a matrix, and what the retention curve
-  shape tells you about product/onboarding health.
-- **Forecasting**: Explain the trade-off of picking an interpretable
-  trend + moving-average blend over a more complex model (ARIMA/Prophet)
-  for a first-pass, stakeholder-facing forecast — and how you'd validate it
-  (holdout months, MAPE) if this were production.
-- **Business impact**: Tie segments to action — Champions get loyalty/VIP
-  treatment, At-Risk-High-Value get targeted win-back campaigns, Hibernating
-  get low-cost automated nudges (not premium spend).
